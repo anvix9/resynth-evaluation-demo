@@ -5,15 +5,6 @@ Interactive evaluation portal for the paper **"How Psychological Learning Paradi
 📄 **Paper**: [arXiv:2603.18203](https://arxiv.org/abs/2603.18203)  
 🔬 **Status**: Preprint (v2, March 22 2026) · CC BY 4.0  
 
-## Authors
-
-- **Alex Anvi Eponon**\* — CIC-IPN, Mexico City
-- **Ildar Batyrshin** — CIC-IPN, Mexico City
-- **Christian E. Maldonado-Sifuentes** — CIC-IPN, Mexico City
-- **Grigori Sidorov** — CIC-IPN, Mexico City
-
-\*Corresponding author: epononanvi@gmail.com
-
 ## About the paper
 
 The paper argues that the dominant AI paradigms — reinforcement learning, deep learning, and integrative approaches — inherited structural limitations from the psychological learning theories that inspired them (behaviorism, cognitivism, and constructivism, respectively). It further examines a cross-cultural divergence in the interpretation of rote learning, introduces **ReSynth**, a trimodular conceptual framework separating reasoning (Intellect), purpose (Identity), and knowledge (Memory) as architecturally independent components, and draws on Aizawa's systematicity critique to argue that these inherited limitations are structural, not superficial.
@@ -111,6 +102,15 @@ If you use this work, please cite:
   url={https://arxiv.org/abs/2603.18203}
 }
 ```
+
+## Authors
+
+- **Alex Anvi Eponon**\* — CIC-IPN, Mexico City
+- **Ildar Batyrshin** — CIC-IPN, Mexico City
+- **Christian E. Maldonado-Sifuentes** — CIC-IPN, Mexico City
+- **Grigori Sidorov** — CIC-IPN, Mexico City
+
+\*Corresponding author: epononanvi@gmail.com
 
 ## License
 

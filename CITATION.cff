@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper as below."
+title: "How Psychological Learning Paradigms Shaped and Constrained Artificial Intelligence"
+type: article
+authors:
+  - family-names: Eponon
+    given-names: Alex Anvi
+    email: aeponon2023@cic.ipn.mx
+    affiliation: "Centro de Investigación en Computación (CIC), Instituto Politécnico Nacional (IPN)"
+    orcid: ""
+  - family-names: Batyrshin
+    given-names: Ildar
+    affiliation: "Centro de Investigación en Computación (CIC), Instituto Politécnico Nacional (IPN)"
+  - family-names: Maldonado-Sifuentes
+    given-names: Christian E.
+    affiliation: "Centro de Investigación en Computación (CIC), Instituto Politécnico Nacional (IPN)"
+  - family-names: Sidorov
+    given-names: Grigori
+    affiliation: "Centro de Investigación en Computación (CIC), Instituto Politécnico Nacional (IPN)"
+date-released: "2026-03-22"
+url: "https://arxiv.org/abs/2603.18203"
+doi: "10.48550/arXiv.2603.18203"
+keywords:
+  - philosophy of artificial intelligence
+  - cognitive architecture
+  - systematicity
+  - connectionism
+  - compositionality
+  - learning theory
+  - ReSynth
+license: CC-BY-4.0
+repository-code: "https://github.com/YOUR_USERNAME/resynth-evaluation-portal"
+abstract: >-
+  The dominant paradigms of artificial intelligence were shaped by learning
+  theories from psychology: behaviorism inspired reinforcement learning,
+  cognitivism gave rise to deep learning and memory-augmented architectures,
+  and constructivism influenced curriculum learning and compositional
+  approaches. This paper introduces ReSynth, a trimodular framework that
+  separates reasoning (Intellect), purpose (Identity), and knowledge (Memory)
+  as architecturally independent components.

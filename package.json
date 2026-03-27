@@ -1,0 +1,34 @@
+{
+  "name": "resynth-evaluation-portal",
+  "version": "1.0.0",
+  "description": "Interactive evaluation portal for 'How Psychological Learning Paradigms Shaped and Constrained Artificial Intelligence' (arXiv:2603.18203)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.0"
+  },
+  "keywords": [
+    "resynth",
+    "cognitive-architecture",
+    "systematicity",
+    "ai-philosophy",
+    "learning-theory",
+    "evaluation-portal"
+  ],
+  "author": "Alex Anvi Eponon <aeponon2023@cic.ipn.mx>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/resynth-evaluation-portal.git"
+  },
+  "homepage": "https://arxiv.org/abs/2603.18203"
+}

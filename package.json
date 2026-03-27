@@ -1,5 +1,5 @@
 {
-  "name": "resynth-evaluation-portal",
+  "name": "resynth-evaluation-demo",
   "version": "1.0.0",
   "description": "Interactive evaluation portal for 'How Psychological Learning Paradigms Shaped and Constrained Artificial Intelligence' (arXiv:2603.18203)",
   "type": "module",
@@ -24,11 +24,11 @@
     "learning-theory",
     "evaluation-portal"
   ],
-  "author": "Alex Anvi Eponon <aeponon2023@cic.ipn.mx>",
+  "author": "Alex Anvi Eponon <epononanvi@gmail.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/resynth-evaluation-portal.git"
+    "url": "https://github.com/anvix9/resynth-evaluation-demo.git"
   },
   "homepage": "https://arxiv.org/abs/2603.18203"
 }

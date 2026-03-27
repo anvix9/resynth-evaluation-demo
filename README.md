@@ -4,7 +4,6 @@ Interactive evaluation portal for the paper **"How Psychological Learning Paradi
 
 📄 **Paper**: [arXiv:2603.18203](https://arxiv.org/abs/2603.18203)  
 🔬 **Status**: Preprint (v2, March 22 2026) · CC BY 4.0  
-🏛️ **Venue**: Submitted to ICSSH 2026
 
 ## Authors
 
@@ -13,7 +12,7 @@ Interactive evaluation portal for the paper **"How Psychological Learning Paradi
 - **Christian E. Maldonado-Sifuentes** — CIC-IPN, Mexico City
 - **Grigori Sidorov** — CIC-IPN, Mexico City
 
-\*Corresponding author: aeponon2023@cic.ipn.mx
+\*Corresponding author: epononanvi@gmail.com
 
 ## About the paper
 
@@ -21,22 +20,22 @@ The paper argues that the dominant AI paradigms — reinforcement learning, deep
 
 ### Key contributions
 
-1. **Genealogy with precision** — Traces psychology → AI identifying specific assumptions carried forward and specific limitations inherited
-2. **Cross-cultural bridge** — Eastern rote learning as structured pre-learning phase, a novel connection to modular AI architecture
-3. **Systematicity argument** — Aizawa's P\* applied to CoT, RAG, RLHF as auxiliary hypotheses
-4. **ReSynth framework** — Trimodular separation where adaptability is a consequence of design, not a correction
+1. **Genealogy with precision** - Traces psychology → AI identifying specific assumptions carried forward and specific limitations inherited
+2. **Cross-cultural bridge** - Eastern rote learning as structured pre-learning phase, a novel connection to modular AI architecture
+3. **Systematicity argument** - Aizawa's P\* applied to CoT, RAG, RLHF as auxiliary hypotheses
+4. **ReSynth framework** - Trimodular separation where adaptability is a consequence of design, not a correction
 
 ## About this demo
 
 This repository contains an interactive evaluation portal built in React that provides:
 
-- **Paper overview** — Metric cards, central thesis, fourfold contribution structure
-- **Psychology → AI genealogy** — Expandable cards for each of the four paradigms with inherited strengths and limitations
-- **Rote learning reappraisal** — Western vs. Eastern views with interactive five-phase cycle stepper mapped to ReSynth components
-- **Structural diagnosis** — Entanglement problem visualization, Aizawa's P\* diagnosis, correction techniques classified
-- **ReSynth framework** — Interactive trimodule explorer (Intellect δ,ρ,A / Identity I / Memory) with empirical support
-- **Ptolemaic objection** — Fig. 3 side-by-side: Connectionism's P\* approach vs. ReSynth's closed algebra (E vs. P\* distinction)
-- **Interactive scoring** — Six evaluation criteria with real-time composite scoring and distribution visualization
+- **Paper overview** - Metric cards, central thesis, fourfold contribution structure
+- **Psychology → AI genealogy** - Expandable cards for each of the four paradigms with inherited strengths and limitations
+- **Rote learning reappraisal** - Western vs. Eastern views with interactive five-phase cycle stepper mapped to ReSynth components
+- **Structural diagnosis** - Entanglement problem visualization, Aizawa's P\* diagnosis, correction techniques classified
+- **ReSynth framework** - Interactive trimodule explorer (Intellect δ,ρ,A / Identity I / Memory) with empirical support
+- **Ptolemaic objection** - Fig. 3 side-by-side: Connectionism's P\* approach vs. ReSynth's closed algebra (E vs. P\* distinction)
+- **Interactive scoring** - Six evaluation criteria with real-time composite scoring and distribution visualization
 
 ## Getting started
 
@@ -48,8 +47,8 @@ This repository contains an interactive evaluation portal built in React that pr
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/resynth-evaluation-portal.git
-cd resynth-evaluation-portal
+git clone https://github.com/anvix9/resynth-evaluation-demo.git
+cd resynth-evaluation-demo
 npm install
 ```
 

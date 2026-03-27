@@ -5,7 +5,7 @@ type: article
 authors:
   - family-names: Eponon
     given-names: Alex Anvi
-    email: aeponon2023@cic.ipn.mx
+    email: epononanvi@gmail.com
     affiliation: "Centro de Investigación en Computación (CIC), Instituto Politécnico Nacional (IPN)"
     orcid: ""
   - family-names: Batyrshin
@@ -29,7 +29,7 @@ keywords:
   - learning theory
   - ReSynth
 license: CC-BY-4.0
-repository-code: "https://github.com/YOUR_USERNAME/resynth-evaluation-portal"
+repository-code: "https://github.com/YOUR_USERNAME/resynth-evaluation-demo"
 abstract: >-
   The dominant paradigms of artificial intelligence were shaped by learning
   theories from psychology: behaviorism inspired reinforcement learning,

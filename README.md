@@ -7,7 +7,7 @@ Interactive evaluation portal for the paper **"How Psychological Learning Paradi
 
 ## About the paper
 
-The paper argues that the dominant AI paradigms — reinforcement learning, deep learning, and integrative approaches — inherited structural limitations from the psychological learning theories that inspired them (behaviorism, cognitivism, and constructivism, respectively). It further examines a cross-cultural divergence in the interpretation of rote learning, introduces **ReSynth**, a trimodular conceptual framework separating reasoning (Intellect), purpose (Identity), and knowledge (Memory) as architecturally independent components, and draws on Aizawa's systematicity critique to argue that these inherited limitations are structural, not superficial.
+The paper argues that the dominant AI paradigms such as reinforcement learning, deep learning, and integrative approaches inherited structural limitations from the psychological learning theories that inspired them (behaviorism, cognitivism, and constructivism, respectively). It further examines a cross-cultural divergence in the interpretation of rote learning, introduces **ReSynth**, a trimodular conceptual framework separating reasoning (Intellect), purpose (Identity), and knowledge (Memory) as architecturally independent components, and draws on Aizawa's systematicity critique to argue that these inherited limitations are structural, not superficial.
 
 ### Key contributions
 
